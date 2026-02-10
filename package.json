@@ -1,0 +1,28 @@
+{
+  "name": "nodejs-api-example",
+  "version": "1.0.0",
+  "description": "API Node.js com Docker e testes",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "NODE_ENV=test jest",
+    "test:watch": "NODE_ENV=test jest --watch",
+    "test:coverage": "NODE_ENV=test jest --coverage",
+    "docs": "./node_modules/.bin/jsdoc -c jsdoc.json",
+    "docs:serve": "npm run docs && npx http-server ./docs -a 0.0.0.0 -p 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "docdash": "^2.0.2",
+    "jest": "^29.7.0",
+    "jsdoc": "^4.0.5",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  }
+}
